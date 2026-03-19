@@ -1,0 +1,5 @@
+[project]
+id = "ahytgciebnuuthlyfocr"
+
+[functions.scrape-events]
+verify_jwt = false
